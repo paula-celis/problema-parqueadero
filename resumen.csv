@@ -1,0 +1,14 @@
+﻿Metrica,Promedio
+atencion_prom_min,3.5955007490403164
+atencion_con_transitorio_min,3.5513865224502945
+espera_con_transitorio_min,11.993108864732168
+espera_prom_min,15.53301717309565
+sistema_prom_min,19.12851792213595
+utilizacion,0.7734262882801148
+cajero_1_atencion_min,3.5994504016709685
+cajero_2_atencion_min,3.5965390287660712
+cajero_3_atencion_min,3.5905128166839093
+usuarios_rapido,5358.219696969697
+usuarios_normal,4276.204545454545
+usuarios_lento,5886.090909090909
+usuarios_muy_lento,5881.333333333333
